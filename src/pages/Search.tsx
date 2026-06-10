@@ -56,24 +56,24 @@ export function Search() {
            <h3 className="text-sm font-semibold text-zinc-500 uppercase tracking-wider mb-4">Filtreler</h3>
            <div className="space-y-3">
              <label className="flex items-center gap-3 cursor-pointer group">
-               <div className={cn("w-5 h-5 rounded border flex items-center justify-center transition-colors", filterCrueltyFree ? "bg-pink-500 border-pink-500" : "border-zinc-700 group-hover:border-pink-500/50")}>
+               <div className={cn("w-5 h-5 rounded border flex items-center justify-center transition-colors", filterCrueltyFree ? "bg-pink-500 border-pink-500" : "border-zinc-300 dark:border-zinc-700 group-hover:border-pink-500/50")}>
                  {filterCrueltyFree && <div className="w-2.5 h-2.5 bg-white rounded-sm" />}
                </div>
-               <span className="text-zinc-300 group-hover:text-white transition-colors">🐰 Cruelty-Free</span>
+               <span className="text-zinc-700 dark:text-zinc-300 group-hover:text-zinc-900 dark:group-hover:text-white transition-colors">🐰 Cruelty-Free</span>
                <input type="checkbox" className="hidden" checked={filterCrueltyFree} onChange={() => setFilterCrueltyFree(!filterCrueltyFree)} />
              </label>
              <label className="flex items-center gap-3 cursor-pointer group">
-               <div className={cn("w-5 h-5 rounded border flex items-center justify-center transition-colors", filterVegan ? "bg-pink-500 border-pink-500" : "border-zinc-700 group-hover:border-pink-500/50")}>
+               <div className={cn("w-5 h-5 rounded border flex items-center justify-center transition-colors", filterVegan ? "bg-pink-500 border-pink-500" : "border-zinc-300 dark:border-zinc-700 group-hover:border-pink-500/50")}>
                  {filterVegan && <div className="w-2.5 h-2.5 bg-white rounded-sm" />}
                </div>
-               <span className="text-zinc-300 group-hover:text-white transition-colors">🌱 Sadece Vegan</span>
+               <span className="text-zinc-700 dark:text-zinc-300 group-hover:text-zinc-900 dark:group-hover:text-white transition-colors">🌱 Sadece Vegan</span>
                <input type="checkbox" className="hidden" checked={filterVegan} onChange={() => setFilterVegan(!filterVegan)} />
              </label>
              <label className="flex items-center gap-3 cursor-pointer group">
-               <div className={cn("w-5 h-5 rounded border flex items-center justify-center transition-colors", filterNoBoycott ? "bg-pink-500 border-pink-500" : "border-zinc-700 group-hover:border-pink-500/50")}>
+               <div className={cn("w-5 h-5 rounded border flex items-center justify-center transition-colors", filterNoBoycott ? "bg-pink-500 border-pink-500" : "border-zinc-300 dark:border-zinc-700 group-hover:border-pink-500/50")}>
                  {filterNoBoycott && <div className="w-2.5 h-2.5 bg-white rounded-sm" />}
                </div>
-               <span className="text-zinc-300 group-hover:text-white transition-colors">✅ Boykotsuz</span>
+               <span className="text-zinc-700 dark:text-zinc-300 group-hover:text-zinc-900 dark:group-hover:text-white transition-colors">✅ Boykotsuz</span>
                <input type="checkbox" className="hidden" checked={filterNoBoycott} onChange={() => setFilterNoBoycott(!filterNoBoycott)} />
              </label>
            </div>
@@ -86,7 +86,7 @@ export function Search() {
               onClick={() => setCategory('')}
               className={cn(
                 "text-left px-3 py-2 rounded-lg text-sm transition-colors",
-                !category ? "bg-white/10 text-white font-medium" : "text-zinc-400 hover:bg-white/5 hover:text-zinc-200"
+                !category ? "bg-zinc-200 dark:bg-white/10 text-zinc-900 dark:text-white font-medium" : "text-zinc-600 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-white/5 hover:text-zinc-900 dark:hover:text-zinc-200"
               )}
             >
               Tümü
@@ -97,7 +97,7 @@ export function Search() {
                 onClick={() => setCategory(cat)}
                 className={cn(
                   "text-left px-3 py-2 rounded-lg text-sm transition-colors",
-                  category === cat ? "bg-white/10 text-white font-medium" : "text-zinc-400 hover:bg-white/5 hover:text-zinc-200"
+                  category === cat ? "bg-zinc-200 dark:bg-white/10 text-zinc-900 dark:text-white font-medium" : "text-zinc-600 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-white/5 hover:text-zinc-900 dark:hover:text-zinc-200"
                 )}
               >
                 {cat}
@@ -110,7 +110,7 @@ export function Search() {
       {/* Results */}
       <main className="flex-1">
         <div className="mb-6 flex items-center justify-between">
-          <h1 className="text-2xl font-bold text-white">Tüm Markalar</h1>
+          <h1 className="text-2xl font-bold text-zinc-900 dark:text-white">Tüm Markalar</h1>
           <div className="text-sm text-zinc-500">
             {results.length} sonuç bulundu
           </div>
@@ -123,13 +123,13 @@ export function Search() {
             ))}
           </div>
         ) : (
-          <div className="text-center py-20 bg-zinc-900/30 rounded-3xl border border-white/5">
+          <div className="text-center py-20 bg-zinc-100/50 dark:bg-zinc-900/30 rounded-3xl border border-zinc-200 dark:border-white/5">
             <div className="text-4xl mb-4">🔍</div>
-            <h3 className="text-xl font-medium text-white mb-2">Sonuç bulunamadı</h3>
-            <p className="text-zinc-500">Arama kriterlerinizi değiştirerek tekrar deneyin.</p>
+            <h3 className="text-xl font-medium text-zinc-900 dark:text-white mb-2">Sonuç bulunamadı</h3>
+            <p className="text-zinc-600 dark:text-zinc-500">Arama kriterlerinizi değiştirerek tekrar deneyin.</p>
             <button 
               onClick={() => { setQuery(''); setCategory(''); setFilterCrueltyFree(false); setFilterVegan(false); setFilterNoBoycott(false); }}
-              className="mt-6 px-6 py-2 bg-white/10 hover:bg-white/20 text-white rounded-full font-medium transition-colors"
+              className="mt-6 px-6 py-2 bg-zinc-200 dark:bg-white/10 hover:bg-zinc-300 dark:hover:bg-white/20 text-zinc-900 dark:text-white rounded-full font-medium transition-colors"
             >
               Filtreleri Temizle
             </button>

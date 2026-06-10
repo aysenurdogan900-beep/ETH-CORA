@@ -237,16 +237,16 @@ export function BrandLogo({ name, logoUrl: providedLogoUrl, className, size = 'm
     }
   };
 
-  if (hasError) {
+    if (hasError) {
     return (
-      <div className={cn("bg-zinc-100 border border-zinc-200 flex items-center justify-center shrink-0", sizes[size], className)}>
-        <span className="font-bold text-zinc-400 text-center uppercase tracking-wider">{name.substring(0, 2)}</span>
+      <div className={cn("bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-white/5 flex items-center justify-center shrink-0", sizes[size], className)}>
+        <span className="font-bold text-zinc-400 dark:text-zinc-500 text-center uppercase tracking-wider">{name.substring(0, 2)}</span>
       </div>
     );
   }
 
   return (
-    <div className={cn("bg-white border border-black/5 flex items-center justify-center shrink-0 overflow-hidden", sizes[size], className)}>
+    <div className={cn("bg-white border border-black/5 dark:border-white/10 flex items-center justify-center shrink-0 overflow-hidden", sizes[size], className)}>
       <img 
         src={src} 
         alt={name} 

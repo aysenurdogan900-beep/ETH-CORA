@@ -21,8 +21,8 @@ export function Favorites() {
           <Heart className="w-6 h-6 text-pink-500 fill-pink-500" />
         </div>
         <div>
-          <h1 className="text-3xl font-bold text-white">Favorilerim</h1>
-          <p className="text-zinc-500 mt-1">Takip ettiğiniz ve kaydettiğiniz markalar</p>
+          <h1 className="text-3xl font-bold text-zinc-900 dark:text-white">Favorilerim</h1>
+          <p className="text-zinc-600 dark:text-zinc-500 mt-1">Takip ettiğiniz ve kaydettiğiniz markalar</p>
         </div>
       </div>
 
@@ -33,13 +33,13 @@ export function Favorites() {
           ))}
         </div>
       ) : (
-        <div className="text-center py-24 bg-zinc-900/30 rounded-3xl border border-white/5">
-          <Heart className="w-16 h-16 text-zinc-700 mx-auto mb-6" />
-          <h3 className="text-2xl font-medium text-white mb-3">Henüz favori markan yok</h3>
-          <p className="text-zinc-500 mb-8 max-w-sm mx-auto">Markaları inceleyip beğendiklerini favorilerine ekleyerek kendi etik rehberini oluşturabilirsin.</p>
+        <div className="text-center py-24 bg-white dark:bg-zinc-900/30 rounded-3xl border border-zinc-200 dark:border-white/5 shadow-sm dark:shadow-none">
+          <Heart className="w-16 h-16 text-zinc-300 dark:text-zinc-700 mx-auto mb-6" />
+          <h3 className="text-2xl font-medium text-zinc-900 dark:text-white mb-3">Henüz favori markan yok</h3>
+          <p className="text-zinc-600 dark:text-zinc-500 mb-8 max-w-sm mx-auto">Markaları inceleyip beğendiklerini favorilerine ekleyerek kendi etik rehberini oluşturabilirsin.</p>
           <Link 
             to="/search" 
-            className="px-8 py-3 bg-white text-black hover:bg-zinc-200 rounded-full font-bold transition-all shadow-[0_0_20px_rgba(255,255,255,0.2)]"
+            className="px-8 py-3 bg-zinc-900 dark:bg-white text-white dark:text-black hover:bg-zinc-800 dark:hover:bg-zinc-200 rounded-full font-bold transition-all"
           >
             Markaları Keşfet
           </Link>
