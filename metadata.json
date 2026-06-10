@@ -1,0 +1,8 @@
+{
+  "name": "Ethicora",
+  "description": "Kozmetik ve kişisel bakım ürünleri için etik tüketim rehberi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
